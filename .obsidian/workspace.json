@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "Introduction to Clean Architecture"
             }
+          },
+          {
+            "id": "2db1889a194ce9ee",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "canvas/261130-Smartcase-Architecture.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "261130-Smartcase-Architecture.excalidraw"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -90,7 +103,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 329.34765625
+    "width": 329.34765625,
+    "collapsed": true
   },
   "right": {
     "id": "62fd29d0f725f7af",
@@ -216,15 +230,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8c479b520aec4200",
+  "active": "2db1889a194ce9ee",
   "lastOpenFiles": [
-    "public/drafts/utils/cheatsheets/Git.md",
     "public/drafts/develop/architecture/clean architecture/Introduction to Clean Architecture.md",
-    "canvas/260102-Smartcase-MVP.excalidraw.md",
-    "public/drafts/develop/architecture/clean architecture/Advantages, Cost & Implementation of Clean Architecture.md",
+    "canvas/261130-Smartcase-Architecture.excalidraw.md",
     "public/drafts/develop/architecture/clean architecture/Dependency Rule on Clean Architecture.md",
-    "public/drafts/develop/architecture/$Patrones de Arquitectura de Software.md",
+    "public/drafts/develop/architecture/clean architecture/Advantages, Cost & Implementation of Clean Architecture.md",
     "public/drafts/develop/architecture/$Hexagonal Architecture, DDD (Domain Driven Development).md",
+    "canvas/Untitled.md",
+    "public/drafts/utils/cheatsheets/Git.md",
+    "canvas/260102-Smartcase-MVP.excalidraw.md",
+    "public/drafts/develop/architecture/$Patrones de Arquitectura de Software.md",
     "canvas/260102-SmartCase-MVP.excalidraw.md",
     "public/now/Metodologias de Toma de Apuntes.md",
     "public/drafts/develop/css/BEM (Block Element Modifier).md",
@@ -243,8 +259,6 @@
     "jobs/asinfo/Java/JAVA Collections (Comparator).md",
     "jobs/asinfo/Java/JAVA Collections (Collectors).md",
     "jobs/asinfo/Java/JAVA Collections (Arrays).md",
-    "jobs/asinfo/Java/JAVA Collections (ArrayList).md",
-    "jobs/andelytica/projects/Quipus/Meets/$Sprint (260520). Visualización, Lista General & Dashboard de Información - Contactos.md",
     "jobs/andelytica/projects/Quipus/Meets",
     "jobs/andelytica/projects/Quipus",
     "jobs/andelytica/projects/ARs Tracker",
