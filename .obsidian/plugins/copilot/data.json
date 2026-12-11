@@ -514,15 +514,6 @@
     {
       "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
       "info": {
-        "id": "opencode/flint-40b-free",
-        "displayName": "opencode/Flint 40B Free"
-      },
-      "configuredModelId": "cc497e20-9ae4-4d93-82cf-db9a441c0708",
-      "configuredAt": 1794011508552
-    },
-    {
-      "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
-      "info": {
         "id": "opencode/iceman-free",
         "displayName": "opencode/Iceman Free"
       },
@@ -586,11 +577,11 @@
     {
       "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
       "info": {
-        "id": "opencode/tinsel-alpha-free",
-        "displayName": "opencode/Tinsel Alpha Free"
+        "id": "opencode/flint-v1.1-free",
+        "displayName": "opencode/Flint 1.1 Free"
       },
-      "configuredModelId": "34a190c3-4811-4493-9e6c-5c361bd72df1",
-      "configuredAt": 1796777620495
+      "configuredModelId": "d24d024a-bf7d-433e-852c-411056d25ac0",
+      "configuredAt": 1796952914346
     }
   ],
   "backends": {
