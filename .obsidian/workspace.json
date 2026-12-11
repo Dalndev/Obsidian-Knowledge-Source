@@ -212,8 +212,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5c30e0e76896b19e",
+  "active": "8564262d29f4dca4",
   "lastOpenFiles": [
+    "public/drafts/develop/devcontainers",
     "canvas/261130-Smartcase-Architecture.excalidraw.md",
     "jobs/andelytica/canvas/wireframes/261029-ARs-ActitvitiesTracker.excalidraw.md",
     "canvas/libs/local-library.excalidrawlib",
@@ -247,7 +248,6 @@
     "public/drafts/develop/css/BEM (Block Element Modifier).md",
     "public/drafts/develop/css/CSS Selectors.md",
     "public/drafts/develop/css",
-    "jobs/asinfo/Java/Technical Review (JAVA).md",
     "jobs/andelytica/projects/Quipus/Meets",
     "jobs/andelytica/projects/Quipus",
     "public/drafts/utils/Untitled.canvas",
