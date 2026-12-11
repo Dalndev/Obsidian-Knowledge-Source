@@ -4,37 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "036db7e38c840476",
+        "id": "e0637651763f78bf",
         "type": "tabs",
         "children": [
           {
-            "id": "8c479b520aec4200",
+            "id": "5c30e0e76896b19e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "public/drafts/develop/architecture/clean architecture/Introduction to Clean Architecture.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Introduction to Clean Architecture"
-            }
-          },
-          {
-            "id": "2db1889a194ce9ee",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "canvas/261130-Smartcase-Architecture.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "261130-Smartcase-Architecture.excalidraw"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -103,8 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 329.34765625,
-    "collapsed": true
+    "width": 329.34765625
   },
   "right": {
     "id": "62fd29d0f725f7af",
@@ -191,8 +173,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           },
           {
@@ -206,7 +188,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -230,16 +212,35 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2db1889a194ce9ee",
+  "active": "5c30e0e76896b19e",
   "lastOpenFiles": [
-    "public/drafts/develop/architecture/clean architecture/Introduction to Clean Architecture.md",
     "canvas/261130-Smartcase-Architecture.excalidraw.md",
+    "jobs/andelytica/canvas/wireframes/261029-ARs-ActitvitiesTracker.excalidraw.md",
+    "canvas/libs/local-library.excalidrawlib",
+    "canvas/libs",
+    "jobs/andelytica/projects/Funding/Tasks. Funding v4.md",
+    "jobs/andelytica/projects/Funding/Funding. Protocol, Gestión de Solicitudes PO (PayOffs) en Villagomez Capital.md",
+    "jobs/andelytica/knowledge/Infrastructure/Networking/v0/Network. Villagomez Capital Infraestructura de Red.md",
+    "jobs/andelytica/knowledge/Infrastructure/Networking/v0/250627-NetworkTopology-v0.excalidraw.md",
+    "jobs/andelytica/knowledge/Infrastructure/Networking/v0",
+    "jobs/andelytica/projects/Billing/Invoincement. Protocol, Gestión para Ejecución de Creación de Factura.md",
+    "jobs/andelytica/projects/Billing",
+    "jobs/andelytica/knowledge/Infrastructure/Networking/v1/Networking. TI Infrastructura de Red.md",
+    "jobs/andelytica/knowledge/Infrastructure/Networking/v1/261209-NetworkingTopology-v1.excalidraw.md",
+    "jobs/andelytica/knowledge/Infrastructure/Networking/v1",
+    "jobs/ti/canvas",
+    "jobs/andelytica/canvas/infrastructure/250828-Villagomez-MultiTenant.excalidraw.md",
+    "jobs/andelytica/knowledge/Microsoft 365/M365 Admin Centers/Entra ID/M365. Setup, Conditional Access.md",
+    "jobs/andelytica/knowledge/Microsoft 365/M365 Admin Centers/Entra ID/M365. Protocol, Gestión de MFA (Multifactor Authentication) en Usuario Microsoft 365.md",
+    "jobs/andelytica/projects/Funding",
+    "canvas/260102-Smartcase-MVP.excalidraw.md",
+    "canvas/250526-InventoryTracker.excalidraw.md",
+    "public/drafts/develop/architecture/clean architecture/Introduction to Clean Architecture.md",
     "public/drafts/develop/architecture/clean architecture/Dependency Rule on Clean Architecture.md",
     "public/drafts/develop/architecture/clean architecture/Advantages, Cost & Implementation of Clean Architecture.md",
     "public/drafts/develop/architecture/$Hexagonal Architecture, DDD (Domain Driven Development).md",
     "canvas/Untitled.md",
     "public/drafts/utils/cheatsheets/Git.md",
-    "canvas/260102-Smartcase-MVP.excalidraw.md",
     "public/drafts/develop/architecture/$Patrones de Arquitectura de Software.md",
     "canvas/260102-SmartCase-MVP.excalidraw.md",
     "public/now/Metodologias de Toma de Apuntes.md",
@@ -247,27 +248,8 @@
     "public/drafts/develop/css/CSS Selectors.md",
     "public/drafts/develop/css",
     "jobs/asinfo/Java/Technical Review (JAVA).md",
-    "jobs/asinfo/Java/Java Strings.md",
-    "jobs/asinfo/Java/JAVA OPP.md",
-    "jobs/asinfo/Java/JAVA Loops.md",
-    "jobs/asinfo/Java/JAVA Collections (Streams).md",
-    "jobs/asinfo/Java/JAVA Collections (Sets).md",
-    "jobs/asinfo/Java/JAVA Collections (Lists).md",
-    "jobs/asinfo/Java/JAVA Collections (LinkedList).md",
-    "jobs/asinfo/Java/JAVA Collections (Iterator).md",
-    "jobs/asinfo/Java/JAVA Collections (HashMap).md",
-    "jobs/asinfo/Java/JAVA Collections (Comparator).md",
-    "jobs/asinfo/Java/JAVA Collections (Collectors).md",
-    "jobs/asinfo/Java/JAVA Collections (Arrays).md",
     "jobs/andelytica/projects/Quipus/Meets",
     "jobs/andelytica/projects/Quipus",
-    "jobs/andelytica/projects/ARs Tracker",
-    "jobs/andelytica/projects",
-    "jobs/andelytica/knowledge/Microsoft 365/M365 Admin Centers/Sharepoint Online",
-    "jobs/andelytica/knowledge/Microsoft 365/M365 Admin Centers/Microsoft Teams",
-    "jobs/andelytica/knowledge/Microsoft 365/M365 Admin Centers/M365 Admin Center",
-    "jobs/andelytica/knowledge/Microsoft 365/M365 Admin Centers/Entra ID",
-    "jobs/andelytica/knowledge/Microsoft 365/M365 Admin Centers/Intune",
     "public/drafts/utils/Untitled.canvas",
     "assests/Pasted image 20261029130749 4.svg",
     "assests/Pasted image 20261029130749 3.svg",

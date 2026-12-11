@@ -5,6 +5,30 @@
       "path": "canvas/261130-Smartcase-Architecture.excalidraw.md"
     },
     {
+      "basename": "261209-NetworkingTopology-v1.excalidraw",
+      "path": "jobs/andelytica/knowledge/Infrastructure/Networking/v1/261209-NetworkingTopology-v1.excalidraw.md"
+    },
+    {
+      "basename": "250627-NetworkTopology-v0.excalidraw",
+      "path": "jobs/andelytica/knowledge/Infrastructure/Networking/v0/250627-NetworkTopology-v0.excalidraw.md"
+    },
+    {
+      "basename": "Networking. TI Infrastructura de Red",
+      "path": "jobs/andelytica/knowledge/Infrastructure/Networking/v1/Networking. TI Infrastructura de Red.md"
+    },
+    {
+      "basename": "261029-ARs-ActitvitiesTracker.excalidraw",
+      "path": "jobs/andelytica/canvas/wireframes/261029-ARs-ActitvitiesTracker.excalidraw.md"
+    },
+    {
+      "basename": "260102-Smartcase-MVP.excalidraw",
+      "path": "canvas/260102-Smartcase-MVP.excalidraw.md"
+    },
+    {
+      "basename": "250526-InventoryTracker.excalidraw",
+      "path": "canvas/250526-InventoryTracker.excalidraw.md"
+    },
+    {
       "basename": "Introduction to Clean Architecture",
       "path": "public/drafts/develop/architecture/clean architecture/Introduction to Clean Architecture.md"
     },
@@ -27,10 +51,6 @@
     {
       "basename": "$Patrones de Arquitectura de Software",
       "path": "public/drafts/develop/architecture/$Patrones de Arquitectura de Software.md"
-    },
-    {
-      "basename": "261029-ARs-ActitvitiesTracker.excalidraw",
-      "path": "jobs/andelytica/canvas/wireframes/261029-ARs-ActitvitiesTracker.excalidraw.md"
     },
     {
       "basename": "Metodologias de Toma de Apuntes",
@@ -149,10 +169,6 @@
       "path": "jobs/props/Frappe (Learning Management System).md"
     },
     {
-      "basename": "250526-InventoryTracker.excalidraw",
-      "path": "canvas/250526-InventoryTracker.excalidraw.md"
-    },
-    {
       "basename": "Análisis Financiero",
       "path": "src/business/@Factoring/Finanzas/Análisis Financiero.md"
     },
@@ -183,22 +199,6 @@
     {
       "basename": "AI Chatboot with RAG",
       "path": "public/drafts/ai/AI Chatboot with RAG.md"
-    },
-    {
-      "basename": "Redhat. Acelera el desarrollo de aplicaciones con Red Hat Advanced Developer Suite",
-      "path": "others/ansible/Redhat. Acelera el desarrollo de aplicaciones con Red Hat Advanced Developer Suite.md"
-    },
-    {
-      "basename": "Modifiers, State (Estado)",
-      "path": "public/drafts/design/design system (ui)/Modifiers, State (Estado).md"
-    },
-    {
-      "basename": "Procesos de Importacion y Distribuición",
-      "path": "public/drafts/business/Procesos de Importacion y Distribuición.md"
-    },
-    {
-      "basename": "Multitenant Organization in M365",
-      "path": "public/drafts/microsoft/tenants/Multitenant Organization in M365.md"
     }
   ],
   "omittedPaths": [],

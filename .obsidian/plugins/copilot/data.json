@@ -332,7 +332,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": "4.0.18",
-  "lastShownStartupVersion": "4.1.0",
+  "lastShownStartupVersion": "4.1.2",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -505,15 +505,6 @@
     {
       "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
       "info": {
-        "id": "opencode/beam-free",
-        "displayName": "opencode/Beam Free"
-      },
-      "configuredModelId": "61a749cb-c337-41a0-a4f4-1e7a0629567d",
-      "configuredAt": 1794011508552
-    },
-    {
-      "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
-      "info": {
         "id": "opencode/deepseek-v4.1-flash-free",
         "displayName": "opencode/DeepSeek V4.1 Flash Free"
       },
@@ -573,6 +564,33 @@
       },
       "configuredModelId": "06755f47-61f5-426a-8e27-e539a5fc4116",
       "configuredAt": 1796079323010
+    },
+    {
+      "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
+      "info": {
+        "id": "opencode/muse-ember-1.1-free",
+        "displayName": "opencode/Muse Ember 1.1 Free"
+      },
+      "configuredModelId": "51096a18-b131-4722-bf1e-67c7ec4a5147",
+      "configuredAt": 1796777620494
+    },
+    {
+      "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
+      "info": {
+        "id": "opencode/subq-savant-1.4-free",
+        "displayName": "opencode/SubQ Savant 1.4 Free"
+      },
+      "configuredModelId": "f6bea86f-2efb-431e-986e-bb69a22328fe",
+      "configuredAt": 1796777620495
+    },
+    {
+      "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
+      "info": {
+        "id": "opencode/tinsel-alpha-free",
+        "displayName": "opencode/Tinsel Alpha Free"
+      },
+      "configuredModelId": "34a190c3-4811-4493-9e6c-5c361bd72df1",
+      "configuredAt": 1796777620495
     }
   ],
   "backends": {
@@ -732,11 +750,8 @@
     ],
     "defaultEnabledIds": [
       "copilot-plus-flash",
-      "glm-5.2",
       "glm-5.3-flash",
-      "deepseek-v4-pro",
-      "deepseek-v4.1-flash",
-      "minimax-m3"
+      "deepseek-v4.1-flash"
     ]
   },
   "autoAddActiveContentToContext": true,
