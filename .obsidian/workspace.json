@@ -11,10 +11,14 @@
             "id": "5c30e0e76896b19e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "public/drafts/develop/devcontainers/Devcontainers.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Devcontainers"
             }
           }
         ]
@@ -212,8 +216,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8564262d29f4dca4",
+  "active": "5c30e0e76896b19e",
   "lastOpenFiles": [
+    "public/drafts/develop/devcontainers/Devcontainers.md",
     "public/drafts/develop/devcontainers",
     "canvas/261130-Smartcase-Architecture.excalidraw.md",
     "jobs/andelytica/canvas/wireframes/261029-ARs-ActitvitiesTracker.excalidraw.md",
@@ -249,7 +254,6 @@
     "public/drafts/develop/css/CSS Selectors.md",
     "public/drafts/develop/css",
     "jobs/andelytica/projects/Quipus/Meets",
-    "jobs/andelytica/projects/Quipus",
     "public/drafts/utils/Untitled.canvas",
     "assests/Pasted image 20261029130749 4.svg",
     "assests/Pasted image 20261029130749 3.svg",

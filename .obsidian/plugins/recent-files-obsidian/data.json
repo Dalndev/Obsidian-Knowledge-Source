@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Devcontainers",
+      "path": "public/drafts/develop/devcontainers/Devcontainers.md"
+    },
+    {
       "basename": "261130-Smartcase-Architecture.excalidraw",
       "path": "canvas/261130-Smartcase-Architecture.excalidraw.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Prompt Engineering",
       "path": "public/drafts/ai/Prompt Engineering.md"
-    },
-    {
-      "basename": "AI Chatboot with RAG",
-      "path": "public/drafts/ai/AI Chatboot with RAG.md"
     }
   ],
   "omittedPaths": [],
