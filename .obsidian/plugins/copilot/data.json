@@ -31,6 +31,7 @@
   "defaultConversationTag": "copilot-conversation",
   "autosaveChat": true,
   "autoAttachActiveNote": true,
+  "noteSelectionToolbar": true,
   "defaultOpenArea": "view",
   "defaultSendShortcut": "enter",
   "customPromptsFolder": "copilot/copilot-custom-prompts",
@@ -341,6 +342,8 @@
   "enableMiyoSearchSkill": true,
   "miyoSearchAll": false,
   "miyoExtraSearchFolders": [],
+  "miyoSearchMaxResults": 20,
+  "miyoSearchMaxVariants": 2,
   "relevantNotesLiveUpdate": true,
   "miyoServerUrl": "",
   "selfHostSearchProvider": "firecrawl",
@@ -364,10 +367,6 @@
   ],
   "reasoningEffort": "low",
   "verbosity": "medium",
-  "memoryFolderName": "copilot/memory",
-  "enableRecentConversations": true,
-  "maxRecentConversations": 30,
-  "enableSavedMemory": true,
   "quickCommandIncludeNoteContext": true,
   "autoAcceptEdits": false,
   "diffViewMode": "split",
@@ -383,15 +382,14 @@
     "offerFeedbackCards": true,
     "notificationSound": true,
     "notificationSoundId": "piano",
-    "welcomeDismissed": true,
     "skills": {
       "folder": "copilot/skills"
     },
     "deviceProfiles": {
       "0c22d717-7a20-463f-8df1-ddfe2cd1824a": {
         "opencode": {
-          "binaryPath": "/Users/dalndev/.obsidian-copilot/opencode/2.0.22/bin/opencode",
-          "binaryVersion": "2.0.22",
+          "binaryPath": "/Users/dalndev/.obsidian-copilot/opencode/2.2.7/bin/opencode",
+          "binaryVersion": "2.2.7",
           "binarySource": "managed",
           "probeSessionId": "ses_e4c94d541ffex2gVBbT6ozFOPn"
         }
@@ -532,29 +530,20 @@
     {
       "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
       "info": {
+        "id": "opencode/flint-v1.1-free",
+        "displayName": "opencode/Flint 1.1 Free"
+      },
+      "configuredModelId": "7dd90157-218e-45f5-b1b9-f156b82c2b90",
+      "configuredAt": 1797172781927
+    },
+    {
+      "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
+      "info": {
         "id": "opencode/hy4-flash-free",
         "displayName": "opencode/Hy4 flash Free"
       },
-      "configuredModelId": "8bf145e2-2829-4a64-943b-6021bbd490b1",
-      "configuredAt": 1794874419245
-    },
-    {
-      "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
-      "info": {
-        "id": "opencode/tidepool-alpha-free",
-        "displayName": "opencode/Tidepool Alpha Free"
-      },
-      "configuredModelId": "2df4f5ee-bc3c-4bba-b08d-7294a1821fce",
-      "configuredAt": 1795138241061
-    },
-    {
-      "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
-      "info": {
-        "id": "opencode/seaglass-alpha-free",
-        "displayName": "opencode/Seaglass Alpha Free"
-      },
-      "configuredModelId": "06755f47-61f5-426a-8e27-e539a5fc4116",
-      "configuredAt": 1796079323010
+      "configuredModelId": "33cb975b-16db-42f9-acfd-30031cb122e5",
+      "configuredAt": 1797172781927
     },
     {
       "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
@@ -562,8 +551,8 @@
         "id": "opencode/muse-ember-1.1-free",
         "displayName": "opencode/Muse Ember 1.1 Free"
       },
-      "configuredModelId": "51096a18-b131-4722-bf1e-67c7ec4a5147",
-      "configuredAt": 1796777620494
+      "configuredModelId": "17137f37-35bd-4f7f-a7d9-b4e2d1dec298",
+      "configuredAt": 1797172781927
     },
     {
       "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
@@ -571,17 +560,17 @@
         "id": "opencode/subq-savant-1.4-free",
         "displayName": "opencode/SubQ Savant 1.4 Free"
       },
-      "configuredModelId": "f6bea86f-2efb-431e-986e-bb69a22328fe",
-      "configuredAt": 1796777620495
+      "configuredModelId": "1a269ec0-1768-4d1b-99ca-459ce4f24892",
+      "configuredAt": 1797172781927
     },
     {
       "providerId": "c27d61fb-f033-4a95-b680-4bb911721c03",
       "info": {
-        "id": "opencode/flint-v1.1-free",
-        "displayName": "opencode/Flint 1.1 Free"
+        "id": "opencode/tidepool-alpha-free",
+        "displayName": "opencode/Tidepool Alpha Free"
       },
-      "configuredModelId": "d24d024a-bf7d-433e-852c-411056d25ac0",
-      "configuredAt": 1796952914346
+      "configuredModelId": "69686163-dfb6-4475-b1e0-f8cccdb01505",
+      "configuredAt": 1797172781927
     }
   ],
   "backends": {
@@ -745,6 +734,9 @@
       "deepseek-v4.1-flash"
     ]
   },
+  "copilotPlusModelChoices": {},
+  "connectors": [],
+  "customConnectors": [],
   "autoAddActiveContentToContext": true,
   "docProcessorBackend": "plus",
   "autonomousAgentMaxIterations": 4,
@@ -760,6 +752,6 @@
   "selfHostUrl": "",
   "selfHostApiKey": "",
   "_keychainVaultId": "5e19b278",
-  "settingsVersion": 16,
+  "settingsVersion": 17,
   "miyoConnectionMode": "local"
 }

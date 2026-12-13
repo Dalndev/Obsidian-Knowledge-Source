@@ -1,10 +1,10 @@
 ---
 name: obsidian-markdown
-description: Create and edit Obsidian-specific Markdown syntax, including wikilinks, embeds, block references and block IDs, callouts, properties, tags, aliases, and comments. Load before adding or changing any of these in a note.
+description: Create and edit Obsidian-specific Markdown in .md notes, including wikilinks, block IDs (^id) with block and list embeds, heading embeds, callouts, properties and frontmatter, tags, aliases, comments, and Mermaid diagrams. Load before adding or changing any of these in a note, such as linking or embedding a paragraph, list or section, or setting a note's properties, and before drawing a Mermaid diagram in a note or a reply.
 license: MIT
 metadata:
   copilot-enabled-agents: opencode, claude, codex
-  copilot-builtin-version: "2"
+  copilot-builtin-version: "5"
   copilot-upstream-revision: "a1dc48e68138490d522c04cbf5822214c6eb1202"
 ---
 
@@ -82,6 +82,30 @@ Quote wikilinks used as YAML values. See
 Use <code>#nested/tag</code> for inline tags. Hide content from reading view with
 <code>%%inline comments%%</code> or a matching pair of <code>%%</code> markers on
 separate lines.
+
+## Render-safe math
+
+- In a table, write a pipe inside math as <code>\lvert</code>/<code>\rvert</code>
+  and anywhere else as <code>\|</code>; a bare <code>|</code> starts a new column.
+- When a script inserts <code>$$</code>, use a literal or function replacement
+  (JavaScript <code>replace</code> turns <code>$$</code> into <code>$</code>), then
+  recount the delimiters in every changed file.
+
+~~~markdown
+| Name | Formula |
+| --- | --- |
+| Absolute value | $\lvert x \rvert$ |
+~~~
+
+## Render-safe Mermaid
+
+Mermaid ends a statement at <code>;</code>, so a semicolon in a message or label
+breaks the diagram. Write it as <code>#59;</code>:
+
+~~~markdown
+sequenceDiagram
+  Copilot->>Vault: Write the TL#59;DR
+~~~
 
 ## Attribution
 
