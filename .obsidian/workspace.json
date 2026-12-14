@@ -213,12 +213,14 @@
       "obsidian-projects:Open projects": false,
       "obsidian-importer:Import notes": false,
       "obsidian-excalidraw-plugin:New drawing": false,
+      "copilot:Open Copilot Agent Chat": false,
       "obsidian-git:Open Git source control": false,
       "copilot:Open Copilot Chat": false
     }
   },
   "active": "52070d75b79e3d7e",
   "lastOpenFiles": [
+    "jobs/andelytica/projects/Networking Update",
     "copilot/skills/json-canvas/SKILL.md",
     "copilot/skills/json-canvas/LICENSE",
     "copilot/skills/json-canvas/references/EXAMPLES.md",
@@ -254,7 +256,6 @@
     "canvas/260102-Smartcase-MVP.excalidraw.md",
     "canvas/250526-InventoryTracker.excalidraw.md",
     "public/drafts/develop/architecture/clean architecture/Introduction to Clean Architecture.md",
-    "public/drafts/develop/architecture/clean architecture/Dependency Rule on Clean Architecture.md",
     "public/drafts/utils/Untitled.canvas",
     "assests/Pasted image 20261029130749 4.svg",
     "assests/Pasted image 20261029130749 3.svg",

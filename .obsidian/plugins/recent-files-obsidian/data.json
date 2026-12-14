@@ -1,14 +1,6 @@
 {
   "recentFiles": [
     {
-      "basename": "Devcontainers",
-      "path": "public/drafts/develop/devcontainers/Devcontainers.md"
-    },
-    {
-      "basename": "261130-Smartcase-Architecture.excalidraw",
-      "path": "canvas/261130-Smartcase-Architecture.excalidraw.md"
-    },
-    {
       "basename": "261209-NetworkingTopology-v1.excalidraw",
       "path": "jobs/andelytica/knowledge/Infrastructure/Networking/v1/261209-NetworkingTopology-v1.excalidraw.md"
     },
@@ -19,6 +11,22 @@
     {
       "basename": "Networking. TI Infrastructura de Red",
       "path": "jobs/andelytica/knowledge/Infrastructure/Networking/v1/Networking. TI Infrastructura de Red.md"
+    },
+    {
+      "basename": "Network. Villagomez Capital Infraestructura de Red",
+      "path": "jobs/andelytica/knowledge/Infrastructure/Networking/v0/Network. Villagomez Capital Infraestructura de Red.md"
+    },
+    {
+      "basename": "Migración WhatsApp a M365 Teams",
+      "path": "jobs/andelytica/tasks/Migración WhatsApp a M365 Teams.md"
+    },
+    {
+      "basename": "Devcontainers",
+      "path": "public/drafts/develop/devcontainers/Devcontainers.md"
+    },
+    {
+      "basename": "261130-Smartcase-Architecture.excalidraw",
+      "path": "canvas/261130-Smartcase-Architecture.excalidraw.md"
     },
     {
       "basename": "261029-ARs-ActitvitiesTracker.excalidraw",
@@ -191,14 +199,6 @@
     {
       "basename": "Balances Generales",
       "path": "src/business/@Factoring/Finanzas/Balances Generales.md"
-    },
-    {
-      "basename": "Balance General",
-      "path": "src/business/@Factoring/Finanzas/Balance General.md"
-    },
-    {
-      "basename": "Prompt Engineering",
-      "path": "public/drafts/ai/Prompt Engineering.md"
     }
   ],
   "omittedPaths": [],
