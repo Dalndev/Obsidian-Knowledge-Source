@@ -213,7 +213,6 @@
       "obsidian-projects:Open projects": false,
       "obsidian-importer:Import notes": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "copilot:Open Copilot Agent Chat": false,
       "obsidian-git:Open Git source control": false,
       "copilot:Open Copilot Chat": false
     }
