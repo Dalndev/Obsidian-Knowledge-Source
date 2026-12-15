@@ -271,11 +271,11 @@
           }
         ],
         "direction": "vertical",
-        "x": 359,
-        "y": 82,
-        "width": 1681,
-        "height": 1047,
-        "maximize": true,
+        "x": 1,
+        "y": 0,
+        "width": 1365,
+        "height": 1104,
+        "maximize": false,
         "zoom": 0
       }
     ]
