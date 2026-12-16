@@ -33,8 +33,7 @@
               "title": "Networking. TI Infrastructura de Red"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -209,10 +208,10 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "969d1a79453e509f",
+  "active": "bcd81fba918dd62f",
   "lastOpenFiles": [
-    "jobs/andelytica/knowledge/Infrastructure/Networking/v0/Network. Villagomez Capital Infraestructura de Red.md",
     "jobs/andelytica/knowledge/Infrastructure/Networking/v1/Networking. TI Infrastructura de Red.md",
+    "jobs/andelytica/knowledge/Infrastructure/Networking/v0/Network. Villagomez Capital Infraestructura de Red.md",
     "jobs/andelytica/knowledge/Infrastructure/Networking/v1/261209-NetworkingTopology-v1.excalidraw.md",
     "jobs/andelytica/knowledge/Infrastructure/Networking/v0/250627-NetworkTopology-v0.excalidraw.md",
     "public/drafts/develop/devcontainers/Devcontainers.md",
